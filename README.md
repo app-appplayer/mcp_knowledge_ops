@@ -40,6 +40,12 @@ final result2 = await runtime.engine.executePipeline(definition, input, context)
 
 See `docs/` for the requirements, design, test lists and operations guides.
 
+## Learn more
+
+- **Samples** — runnable examples: [github.com/makemind-academy](https://github.com/makemind-academy)
+- **Lessons** — step-by-step courses: [academy.makemind.dev](https://academy.makemind.dev)
+- **Magazine** — articles and case studies: [makemind.dev](https://makemind.dev)
+
 ## Support
 
 - [Issue Tracker](https://github.com/app-appplayer/mcp_knowledge_ops/issues)
